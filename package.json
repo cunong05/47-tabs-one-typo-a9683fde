@@ -1,0 +1,1 @@
+{"description":"make.fun bounty entry: 47 Tabs, One Typo","engines":{"node":">=22.18"},"license":"MIT","name":"47-tabs-one-typo","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
